@@ -1,0 +1,132 @@
+*{
+
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+
+.price-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  width: 100%;
+  max-width: 40rem;
+  padding: 1.5rem;
+  border-radius: 1.25rem;
+  background-color: #f6f6f7;
+}
+
+.price-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.price-values {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+}
+
+.price-current {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #e86327;
+}
+
+.price-old {
+  font-size: 1.15rem;
+  color: #8b8f98;
+    text-decoration: line-through;
+}
+
+.installment {
+  font-size: 1rem;
+  color: #4f535c;
+}
+
+.installment span {
+  color: #e86327;
+  font-weight: bold;
+}
+
+.features-grid {
+display: flex;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+  span {
+    width: 100%;
+    max-width: 5rem;
+}
+}
+.feature-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.9rem 1rem;
+  border: none;
+  border-radius: 0.85rem;
+  background-color: #ffffff;
+  color: #23262d;
+  font-size: 0.95rem;
+  cursor: pointer;
+  text-align: left;
+}
+
+.buy-btn {
+  width: 100%;
+  padding: 1rem;
+  border: none;
+  border-radius: 0.85rem;
+  background-color: #e86327;
+  color: #ffffff;
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.bottom-actions {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.9rem;
+}
+
+.compare-btn,
+.cart-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.95rem 1rem;
+  border: none;
+  border-radius: 0.85rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.compare-btn {
+  background-color: #ffffff;
+  color: #23262d;
+}
+
+.cart-btn {
+  background-color: #f3b79c;
+  color: #3a2319;
+}
+@media (max-width: 34rem) {
+  .features-grid,
+  .bottom-actions {
+    grid-template-columns: 1fr;
+  }
+}
